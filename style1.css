@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: yellow;
+}
+
+main{
+
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.card{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+}
+
+ section:nth-child(1):hover{
+
+    animation-name: move1 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+
+
+}
+
+
+section:nth-child(2):hover{
+
+    animation-name: move2;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: wease-in-out;
+    
+}
+
+
+section:nth-child(3):hover{
+
+    animation-name: move3 ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;  
+}
+
+@keyframes move1{
+
+    0%{
+        /* transition: linear 2s; */
+        transform: scaleX(1);
+         /* transition: 3s; */
+          /* transition: 3s; */
+          /* transition: width 2s linear 1s; */
+
+    }
+    50%{
+        transform: scaleX(2.5);
+    }
+    100%{
+        transform: scaleX(2);
+    }
+
+
+}
+
+@keyframes move2{
+
+    0%{
+        transform: scaleX(2);
+    }
+
+    50%{
+        transform: scaleX(2.5);
+    }
+}
+
+@keyframes move3{
+
+    0%{
+        transform: scaleX(1);
+    }
+
+    50%{
+        transform: scaleX(2.5);
+    }
+
+    100%{
+        transform: scaleX(2);
+    }
+}

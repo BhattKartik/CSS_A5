@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    
+    background-image: url(sky.jpg);
+    height: 50vh;
+    position: relative;
+}
+
+header img{
+    position: absolute;
+    /* top: 0px; */
+    bottom: 0px;
+
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10PX;
+    margin-top: 20px;
+    /* height: 500px; */
+    object-fit: contain;
+}
+
+section  :nth-child(1){
+    background-color: orange;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+section  :nth-child(2){
+    background-color: white;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+section   :nth-child(3){
+    background-color: green;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+main{
+    position: relative;
+    /* background-image: url(road.jpg); */
+     /* background-repeat: repeat-x; */
+     /* background-size: cover; */
+
+    /* animation-name: road; */
+    /* animation-duration: 10s; */
+    /* animation-iteration-count: infinite; */
+    /* animation-timing-function: linear; */
+    /* animation-direction: forwards; */
+}
+
+
+
+main :nth-child(1){
+    width: 500px;
+    position: absolute;
+    z-index: 4;
+}
+
+main :nth-child(2){
+    width: 80px;
+    position: absolute;
+    left: 50px;
+    /* bottom: 20px; */
+    top: 111px;
+    z-index: 3;
+
+    
+    animation-name: wheel-front;
+    animation-duration: 5ms;
+    animation-iteration-count: infinite;
+    /* animation-timing-function: linear; */
+}
+main :nth-child(3){
+    width: 80px;
+    position: absolute  ;
+    left: 355px;
+    /* bottom: 20px; */
+    top: 111px;
+    z-index: 2;
+    
+    animation-name: wheel-front;
+    animation-duration: 5ms;
+    animation-iteration-count: infinite;
+    /* animation-timing-function: linear; */
+}
+
+@keyframes wheel-front{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+main .road{
+    
+    position: absolute;
+    z-index:1 ;
+    width: 100vw;
+    height: 500px;
+    animation-name: moveRoad;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    background-image: url(road.jpg);
+    background-repeat: repeat-x;
+    margin-top: 0px;
+    
+}
+
+
+/* @keyframes road{
+    0%{
+        right: 0%;
+    }
+    100%{
+        right: 100%;
+    }
+} */
+
+@keyframes moveRoad {
+    from {
+        background-position-x: 0;
+    }
+    to {
+        background-position-x: -1000px;
+    }
+}
